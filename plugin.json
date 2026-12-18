@@ -1,0 +1,17 @@
+{
+  "name": "res-patent-prior-art-landscape",
+  "displayName": "Structured Patent and Prior-Art Landscape Searching for R&D (Tìm kiếm bằng sáng chế và bức tranh Prior-Art phục vụ R&D)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/res-patent-prior-art-landscape",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Structured Patent and Prior-Art Landscape Searching for R&D | Tìm kiếm bằng sáng chế và bức tranh Prior-Art phục vụ R&D - Lập kế hoạch và tổng hợp tìm kiếm sáng chế cùng tài liệu kỹ",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply res-patent-prior-art-landscape (Tìm kiếm bằng sáng chế và bức tranh Prior-Art phục vụ R&D) to my current task",
+    "Validate inputs and checklist for res-patent-prior-art-landscape"
+  ]
+}
